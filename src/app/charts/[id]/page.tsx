@@ -111,7 +111,7 @@ export default function ChartDetailPage() {
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:px-5 sm:py-16">
-      <Link href="/charts" className="text-xs text-neutral-500 hover:text-white">← ALL CHARTS</Link>
+      <Link href="/charts" className="text-xs text-neutral-500 hover:text-white">← {t("allCharts")}</Link>
       <div className="mt-6 grid min-w-0 gap-7 md:mt-8 md:grid-cols-[minmax(0,340px)_1fr] md:gap-10">
         <div className="relative aspect-square overflow-hidden border border-line bg-panel"><JacketCarousel images={jacketImages} alt={chart.title} /></div>
         <div>
