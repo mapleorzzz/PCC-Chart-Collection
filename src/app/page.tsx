@@ -44,7 +44,7 @@ export default function HomePage() {
       </section>
       <section className="py-20 sm:py-24">
         <div className="mb-9 flex items-end justify-between"><div><p className="text-[10px] tracking-[0.34em] text-[#7180ae]">COLLECTION / 01</p><h2 className="mt-3 text-2xl font-light tracking-wide text-[#edf0fb]">{t("latestCharts")}</h2></div><Link href="/charts" className="group inline-flex items-center gap-2 text-[10px] tracking-[0.18em] text-[#8793b5] transition hover:text-white">{t("viewAll")} <ArrowUpRight size={13} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" /></Link></div>
-        {loading ? <Loading /> : error ? <EmptyState message={t("noData")} /> : latest.length ? <div className="grid grid-cols-2 gap-x-4 gap-y-9 sm:grid-cols-3 lg:grid-cols-4 sm:gap-x-6">{latest.map((group) => <ChartCard key={group.chart.id} chart={group.chart} group={group.charts} jacketOrder={jacketOrder} />)}</div> : <EmptyState message={t("noCharts")} />}
+        {loading ? <Loading label={t("loading")} /> : error ? <EmptyState message={t("noData")} /> : latest.length ? <div className="grid grid-cols-2 gap-x-4 gap-y-9 sm:grid-cols-3 lg:grid-cols-4 sm:gap-x-6">{latest.map((group) => <ChartCard key={group.chart.id} chart={group.chart} group={group.charts} jacketOrder={jacketOrder} />)}</div> : <EmptyState message={t("noCharts")} />}
       </section>
       <section className="border-t border-[#20294a] py-20 sm:py-24">
         <div className="mb-9 flex items-end justify-between"><div><p className="text-[10px] tracking-[0.34em] text-[#7180ae]">COMMUNITY / 02</p><h2 className="mt-3 text-2xl font-light tracking-wide text-[#edf0fb]">{t("projects")}</h2></div><Link href="/projects" className="group inline-flex items-center gap-2 text-[10px] tracking-[0.18em] text-[#8793b5] transition hover:text-white">{t("viewAll")} <ArrowUpRight size={13} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" /></Link></div>
@@ -54,5 +54,5 @@ export default function HomePage() {
   );
 }
 
-function Loading() { return <div className="py-12 text-center text-xs text-neutral-600">{t("loading")}</div>; }
+function Loading({ label }: { label: string }) { return <div className="py-12 text-center text-xs text-neutral-600">{label}</div>; }
 function EmptyState({ message }: { message: string }) { return <div className="border border-dashed border-[#293250] px-6 py-16 text-center text-sm text-[#7f89a5]">{message}</div>; }
