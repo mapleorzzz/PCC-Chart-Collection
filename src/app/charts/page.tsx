@@ -61,7 +61,7 @@ export default function ChartsPage() {
   return (
     <div className="mx-auto max-w-7xl px-5 py-16">
       <p className="text-[10px] tracking-[0.3em] text-neutral-600">DATABASE / CHARTS</p>
-      <h1 className="mt-3 text-4xl font-light">All charts</h1>
+      <h1 className="mt-3 text-4xl font-light">{t("charts")}</h1>
       <p className="mt-3 text-sm text-neutral-500">{t("chartIntro")}</p>
       <div className="mt-10 grid gap-3 md:grid-cols-[1fr_160px_200px_160px]">
         <label className="flex items-center gap-3 border border-line bg-panel px-4"><Search size={15} className="text-neutral-600" /><input value={query} onChange={(e) => setQuery(e.target.value)} placeholder={t("searchPlaceholder")} className="w-full bg-transparent py-3 text-sm outline-none placeholder:text-neutral-700" /></label>
@@ -69,8 +69,8 @@ export default function ChartsPage() {
         <select value={project} onChange={(e) => setProject(e.target.value)} className="border border-line bg-panel px-3 py-3 text-sm outline-none"><option value="ALL">{t("allProjects")}</option>{projects.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}</select>
         <select value={sort} onChange={(e) => setSort(e.target.value)} className="border border-line bg-panel px-3 py-3 text-sm outline-none"><option value="newest">{t("newest")}</option><option value="oldest">{t("oldest")}</option><option value="title">{t("titleSort")}</option><option value="level-desc">{t("levelHigh")}</option><option value="level-asc">{t("levelLow")}</option></select>
       </div>
-      <div className="mb-6 mt-8 flex items-center justify-between text-xs text-neutral-600"><span>{loading ? "LOADING..." : `${filtered.length} SONGS · ${filtered.reduce((sum, item) => sum + item.charts.length, 0)} CHARTS`}</span><span className="flex items-center gap-2"><SlidersHorizontal size={13} /> GRID VIEW</span></div>
-      {loading ? <div className="py-16 text-center text-xs text-neutral-600">LOADING...</div> : error ? <div className="py-16 text-center text-sm text-neutral-500">{t("loadError")}</div> : filtered.length ? <div className="grid grid-cols-2 gap-x-4 gap-y-9 sm:grid-cols-3 lg:grid-cols-4 sm:gap-x-6">{filtered.map((group) => <ChartCard key={group.chart.id} chart={group.chart} group={group.charts} jacketOrder={jacketOrder} />)}</div> : <div className="border border-dashed border-line px-6 py-20 text-center text-sm text-neutral-600">{t("noMatch")}</div>}
+      <div className="mb-6 mt-8 flex items-center justify-between text-xs text-neutral-600"><span>{loading ? t("loading") : `${filtered.length} SONGS · ${filtered.reduce((sum, item) => sum + item.charts.length, 0)} CHARTS`}</span><span className="flex items-center gap-2"><SlidersHorizontal size={13} /> GRID VIEW</span></div>
+      {loading ? <div className="py-16 text-center text-xs text-neutral-600">{t("loading")}</div> : error ? <div className="py-16 text-center text-sm text-neutral-500">{t("loadError")}</div> : filtered.length ? <div className="grid grid-cols-2 gap-x-4 gap-y-9 sm:grid-cols-3 lg:grid-cols-4 sm:gap-x-6">{filtered.map((group) => <ChartCard key={group.chart.id} chart={group.chart} group={group.charts} jacketOrder={jacketOrder} />)}</div> : <div className="border border-dashed border-line px-6 py-20 text-center text-sm text-neutral-600">{t("noMatch")}</div>}
     </div>
   );
 }
