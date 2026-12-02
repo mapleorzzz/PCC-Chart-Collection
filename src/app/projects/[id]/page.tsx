@@ -28,7 +28,7 @@ export default function ProjectDetailPage() {
         <div className="mt-8 flex flex-wrap gap-x-10 gap-y-4 text-xs text-neutral-500">{project.organizer && <span>{t("organizer")}: {project.organizer}</span>}{(project.startDate || project.endDate) && <span>{t("period")}: {project.startDate || "TBA"} — {project.endDate || "TBA"}</span>}</div>
       </section>
       <section className="py-12">
-        <div className="mb-8 flex items-end justify-between"><div><p className="text-[10px] tracking-[0.3em] text-neutral-600">{t("participatingCharts")}</p><h2 className="mt-2 text-2xl font-light">{t("participatingCharts")}</h2></div><span className="text-xs text-neutral-600">{relatedCharts.reduce((sum, group) => sum + group.charts.length, 0)} {t("chartCount")} · {relatedCharts.length} {t("songs")}</span></div>
+        <div className="mb-8 flex items-end justify-between"><div><p className="text-[10px] tracking-[0.3em] text-neutral-600">PARTICIPATING CHARTS</p><h2 className="mt-2 text-2xl font-light">{t("participatingCharts")}</h2></div><span className="text-xs text-neutral-600">{relatedCharts.reduce((sum, group) => sum + group.charts.length, 0)} {t("chartCount")} · {relatedCharts.length} {t("songs")}</span></div>
         {relatedCharts.length ? <div className="grid grid-cols-2 gap-x-4 gap-y-9 sm:grid-cols-3 lg:grid-cols-4 sm:gap-x-6">{relatedCharts.map((group) => <ChartCard key={group.chart.id} chart={group.chart} group={group.charts} />)}</div> : <div className="border border-dashed border-line px-6 py-16 text-center text-sm text-neutral-600">{t("noProjectCharts")}</div>}
       </section>
     </div>
