@@ -35,7 +35,7 @@ export default function ChartDetailPage() {
   const currentBossAppearance = bossAppearance.songs[groupKey] || bossAppearance.default;
   const isBoss = songCharts.some((item) => item.isBoss);
 
-  if (loading) return <div className="mx-auto max-w-5xl px-5 py-24 text-center text-xs text-neutral-600">LOADING...</div>;
+  if (loading) return <div className="mx-auto max-w-5xl px-5 py-24 text-center text-xs text-neutral-600">{t("loading")}</div>;
   if (error) return <div className="mx-auto max-w-5xl px-5 py-24 text-center text-sm text-neutral-500">{t("loadError")}</div>;
   if (!chart) return <div className="mx-auto max-w-5xl px-5 py-24 text-center"><p className="text-sm text-neutral-500">{t("noChartFound")}</p><Link href="/charts" className="mt-5 inline-block text-xs text-neutral-400 hover:text-white">← {t("allCharts")}</Link></div>;
   const videos = songCharts
@@ -64,7 +64,7 @@ export default function ChartDetailPage() {
       <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-px bg-gradient-to-r from-transparent via-white/35 to-transparent" />
       <div className="mx-auto max-w-6xl px-4 pb-20 pt-10 sm:px-8 sm:pt-16">
         <div className="text-center">
-          <Link href="/charts" className="inline-flex items-center gap-2 text-[10px] tracking-[0.28em] text-neutral-400 transition hover:text-white">← ALL CHARTS</Link>
+          <Link href="/charts" className="inline-flex items-center gap-2 text-[10px] tracking-[0.28em] text-neutral-400 transition hover:text-white">← {t("allCharts")}</Link>
           <p className="mt-8 text-xs font-medium tracking-[0.55em] text-neutral-300 sm:mt-10 sm:text-sm">B O S S&nbsp;&nbsp; C H A R T</p>
           <div className="mx-auto mt-5 flex max-w-3xl items-center gap-3"><span className="h-px flex-1" style={{ background: `linear-gradient(to right, transparent, ${currentBossAppearance.lineColor} 45%, ${currentBossAppearance.lineColor})` }} /><span className="text-[9px] tracking-[0.35em]" style={{ color: currentBossAppearance.labelColor }}>{currentBossAppearance.labelText || "PCC · SPECIAL ARCHIVE"}</span><span className="h-px flex-1" style={{ background: `linear-gradient(to left, transparent, ${currentBossAppearance.lineColor} 45%, ${currentBossAppearance.lineColor})` }} /></div>
         </div>
@@ -128,7 +128,7 @@ export default function ChartDetailPage() {
               ))}
             </div>
           </section>
-          {videos.length > 0 && <section className="mt-8"><p className="mb-3 text-[10px] tracking-[0.3em] text-neutral-600">{t("playVideo")}</p><div className="grid gap-6">{videos.map(({ chart: videoChart, url, id: videoId }) => <div key={videoChart.id}><p className="mb-2 text-xs text-neutral-400">{videoChart.difficulty} {formatLevel(videoChart.level)}</p>{videoId ? <div className="aspect-video overflow-hidden border border-line bg-black"><iframe className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${videoId}`} title={`${chart.title} - ${videoChart.difficulty} YouTube`} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div> : <a href={url} target="_blank" rel="noreferrer" className="text-sm text-neutral-300 underline underline-offset-4">YouTubeで動画を見る ↗</a>}</div>)}</div></section>}
+          {videos.length > 0 && <section className="mt-8"><p className="mb-3 text-[10px] tracking-[0.3em] text-neutral-600">{t("playVideo")}</p><div className="grid gap-6">{videos.map(({ chart: videoChart, url, id: videoId }) => <div key={videoChart.id}><p className="mb-2 text-xs text-neutral-400">{videoChart.difficulty} {formatLevel(videoChart.level)}</p>{videoId ? <div className="aspect-video overflow-hidden border border-line bg-black"><iframe className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${videoId}`} title={`${chart.title} - ${videoChart.difficulty} YouTube`} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div> : <a href={url} target="_blank" rel="noreferrer" className="text-sm text-neutral-300 underline underline-offset-4">{t("watchYoutube")}</a>}</div>)}</div></section>}
         </div>
       </div>
     </div>
