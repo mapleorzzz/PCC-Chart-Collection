@@ -5,6 +5,7 @@ import { useParams } from "next/navigation";
 import { JacketCarousel } from "@/components/jacket-carousel";
 import { usePublicData } from "@/lib/use-public-data";
 import { formatLevel, getOrderedJacketImages } from "@/lib/data";
+import { useI18n } from "@/lib/i18n";
 
 type BossCornerColors = {
   cornerTopLeft: string; cornerTopRight: string;
@@ -23,6 +24,7 @@ function BossGradientFrame({ colors, className = "" }: { colors: BossCornerColor
 }
 
 export default function ChartDetailPage() {
+  const { t } = useI18n();
   const { id } = useParams<{ id: string }>();
   const { charts, jacketOrder, bossAppearance, loading, error } = usePublicData();
   const chart = charts.find((item) => item.id === id);
@@ -34,8 +36,8 @@ export default function ChartDetailPage() {
   const isBoss = songCharts.some((item) => item.isBoss);
 
   if (loading) return <div className="mx-auto max-w-5xl px-5 py-24 text-center text-xs text-neutral-600">LOADING...</div>;
-  if (error) return <div className="mx-auto max-w-5xl px-5 py-24 text-center text-sm text-neutral-500">データを読み込めませんでした。再読み込みしてください。</div>;
-  if (!chart) return <div className="mx-auto max-w-5xl px-5 py-24 text-center"><p className="text-sm text-neutral-500">譜面が見つかりません。</p><Link href="/charts" className="mt-5 inline-block text-xs text-neutral-400 hover:text-white">← ALL CHARTS</Link></div>;
+  if (error) return <div className="mx-auto max-w-5xl px-5 py-24 text-center text-sm text-neutral-500">{t("loadError")}</div>;
+  if (!chart) return <div className="mx-auto max-w-5xl px-5 py-24 text-center"><p className="text-sm text-neutral-500">{t("noChartFound")}</p><Link href="/charts" className="mt-5 inline-block text-xs text-neutral-400 hover:text-white">← {t("allCharts")}</Link></div>;
   const videos = songCharts
     .filter((item) => item.youtubeUrl)
     .map((item) => {
@@ -93,16 +95,16 @@ export default function ChartDetailPage() {
                   <div className="min-w-0">
                     <p className="flex flex-wrap items-baseline gap-x-1 gap-y-1"><span className="text-sm font-medium tracking-wider">{entry.difficulty}</span><span className="text-sm text-neutral-300">{formatLevel(entry.level)}</span></p>
                     {entry.description && <p className="mt-2 whitespace-pre-wrap text-xs leading-6 text-neutral-500">{entry.description}</p>}
-                    <p className="mt-1 break-words text-xs text-neutral-400">Charter : {entry.charter}</p>
+                    <p className="mt-1 break-words text-xs text-neutral-400">{t("charter")} : {entry.charter}</p>
                   </div>
                 </div>
-                {entry.fileUrl ? <a href={entry.fileUrl} className="flex min-h-12 items-center justify-center border border-white/70 bg-white px-5 text-xs font-medium tracking-[0.18em] text-black transition hover:border-white hover:bg-neutral-200 hover:shadow-[0_0_28px_rgba(255,255,255,0.12)]" download>DOWNLOAD <span className="ml-2">↓</span></a> : <span className="flex min-h-12 items-center justify-center border border-white/10 bg-white/[0.03] text-xs tracking-wider text-neutral-500">FILE NOT AVAILABLE</span>}
+                {entry.fileUrl ? <a href={entry.fileUrl} className="flex min-h-12 items-center justify-center border border-white/70 bg-white px-5 text-xs font-medium tracking-[0.18em] text-black transition hover:border-white hover:bg-neutral-200 hover:shadow-[0_0_28px_rgba(255,255,255,0.12)]" download>DOWNLOAD <span className="ml-2">↓</span></a> : <span className="flex min-h-12 items-center justify-center border border-white/10 bg-white/[0.03] text-xs tracking-wider text-neutral-500">{t("filePreparing")}</span>}
               </div>
             ))}
           </div>
         </section>
 
-        {videos.length > 0 && <section className="mx-auto mt-12 max-w-5xl sm:mt-16"><div className="mb-4"><h2 className="text-lg font-light tracking-wider">PLAY VIDEOS</h2></div><div className="grid gap-6 md:grid-cols-2">{videos.map(({ chart: videoChart, url, id: videoId }) => <div key={videoChart.id} className="border border-white/15 bg-black/40 p-3"><p className="mb-3 text-xs tracking-wider text-neutral-300">{videoChart.difficulty} {formatLevel(videoChart.level)}</p>{videoId ? <div className="aspect-video overflow-hidden bg-black"><iframe className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${videoId}`} title={`${chart.title} - ${videoChart.difficulty} YouTube`} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div> : <a href={url} target="_blank" rel="noreferrer" className="text-sm text-neutral-300 underline underline-offset-4">YouTubeで動画を見る ↗</a>}</div>)}</div></section>}
+        {videos.length > 0 && <section className="mx-auto mt-12 max-w-5xl sm:mt-16"><div className="mb-4"><h2 className="text-lg font-light tracking-wider">{t("playVideos")}</h2></div><div className="grid gap-6 md:grid-cols-2">{videos.map(({ chart: videoChart, url, id: videoId }) => <div key={videoChart.id} className="border border-white/15 bg-black/40 p-3"><p className="mb-3 text-xs tracking-wider text-neutral-300">{videoChart.difficulty} {formatLevel(videoChart.level)}</p>{videoId ? <div className="aspect-video overflow-hidden bg-black"><iframe className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${videoId}`} title={`${chart.title} - ${videoChart.difficulty} YouTube`} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div> : <a href={url} target="_blank" rel="noreferrer" className="text-sm text-neutral-300 underline underline-offset-4">{t("watchYoutube")}</a>}</div>)}</div></section>}
       </div>
     </main>
   );
@@ -116,17 +118,17 @@ export default function ChartDetailPage() {
           <h1 className="mt-4 break-words text-2xl font-light sm:text-4xl">{chart.title}</h1>
           <p className="mt-3 text-sm text-neutral-500">{chart.artist}</p>
           <section className="mt-8">
-            <p className="mb-3 text-[10px] tracking-[0.3em] text-neutral-600">AVAILABLE CHARTS</p>
+            <p className="mb-3 text-[10px] tracking-[0.3em] text-neutral-600">{t("availableCharts")}</p>
             <div className="divide-y divide-line border-y border-line">
               {songCharts.map((entry) => (
                 <div key={entry.id} className="flex flex-col justify-between gap-3 py-4 sm:flex-row sm:items-center">
-                  <div><p className="text-sm">{entry.difficulty} <span className="text-neutral-400">{formatLevel(entry.level)}</span></p><p className="mt-1 text-xs text-neutral-500">Charter: {entry.charter} · {entry.publishedAt}</p>{entry.description && <p className="mt-2 whitespace-pre-wrap text-xs leading-6 text-neutral-500">{entry.description}</p>}</div>
-                  {entry.fileUrl ? <a href={entry.fileUrl} className="inline-flex min-h-10 items-center justify-center bg-white px-4 py-2 text-[10px] font-medium tracking-wider text-black hover:bg-neutral-200" download>DOWNLOAD .PEZ ↓</a> : <span className="text-xs text-neutral-600">ファイル準備中</span>}
+                  <div><p className="text-sm">{entry.difficulty} <span className="text-neutral-400">{formatLevel(entry.level)}</span></p><p className="mt-1 text-xs text-neutral-500">{t("charter")}: {entry.charter} · {entry.publishedAt}</p>{entry.description && <p className="mt-2 whitespace-pre-wrap text-xs leading-6 text-neutral-500">{entry.description}</p>}</div>
+                  {entry.fileUrl ? <a href={entry.fileUrl} className="inline-flex min-h-10 items-center justify-center bg-white px-4 py-2 text-[10px] font-medium tracking-wider text-black hover:bg-neutral-200" download>DOWNLOAD .PEZ ↓</a> : <span className="text-xs text-neutral-600">{t("filePreparing")}</span>}
                 </div>
               ))}
             </div>
           </section>
-          {videos.length > 0 && <section className="mt-8"><p className="mb-3 text-[10px] tracking-[0.3em] text-neutral-600">PLAY VIDEO</p><div className="grid gap-6">{videos.map(({ chart: videoChart, url, id: videoId }) => <div key={videoChart.id}><p className="mb-2 text-xs text-neutral-400">{videoChart.difficulty} {formatLevel(videoChart.level)}</p>{videoId ? <div className="aspect-video overflow-hidden border border-line bg-black"><iframe className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${videoId}`} title={`${chart.title} - ${videoChart.difficulty} YouTube`} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div> : <a href={url} target="_blank" rel="noreferrer" className="text-sm text-neutral-300 underline underline-offset-4">YouTubeで動画を見る ↗</a>}</div>)}</div></section>}
+          {videos.length > 0 && <section className="mt-8"><p className="mb-3 text-[10px] tracking-[0.3em] text-neutral-600">{t("playVideo")}</p><div className="grid gap-6">{videos.map(({ chart: videoChart, url, id: videoId }) => <div key={videoChart.id}><p className="mb-2 text-xs text-neutral-400">{videoChart.difficulty} {formatLevel(videoChart.level)}</p>{videoId ? <div className="aspect-video overflow-hidden border border-line bg-black"><iframe className="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${videoId}`} title={`${chart.title} - ${videoChart.difficulty} YouTube`} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div> : <a href={url} target="_blank" rel="noreferrer" className="text-sm text-neutral-300 underline underline-offset-4">YouTubeで動画を見る ↗</a>}</div>)}</div></section>}
         </div>
       </div>
     </div>
