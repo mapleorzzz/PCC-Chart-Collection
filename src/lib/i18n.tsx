@@ -15,7 +15,7 @@ const messages = {
     participatingCharts:"参加譜面", aboutIntro:"PCC Chart Collectionは、PCCのメンバーによって制作されたPhigros Fanmadeの譜面およびコミュニティ企画を整理・紹介する公式譜面倉庫です。",
     aboutUnofficial:"本サイトはPhigros公式およびその権利者とは関係のないファンメイドのプロジェクトです。",
     aboutRights:"掲載されている譜面・音源・画像等の権利は、それぞれの制作者および権利者に帰属します。",
-    allCharts:"すべての譜面", availableCharts:"収録譜面", playVideo:"プレイ動画", playVideos:"プレイ動画", filePreparing:"ファイル準備中",
+    allCharts:"譜面一覧", availableCharts:"収録譜面", playVideo:"プレイ動画", playVideos:"プレイ動画", filePreparing:"ファイル準備中",
     watchYoutube:"YouTubeで動画を見る ↗", charter:"譜面制作者", organizer:"主催", period:"開催期間", viewProject:"企画を見る ↗",
     loading:"読み込み中...", noCover:"画像なし", songs:"曲", chartCount:"譜面",
   },
