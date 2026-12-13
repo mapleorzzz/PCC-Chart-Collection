@@ -4,8 +4,7 @@ const uploadDirectory = "public/uploads";
 const referenceFiles = [
   "src/data/charts.json",
   "src/data/projects.json",
-  "src/data/scheduled-charts.json",
-  "src/data/jacket-order.json"
+  "src/data/scheduled-charts.json"
 ];
 const gracePeriodMs = 7 * 24 * 60 * 60 * 1000;
 
@@ -68,11 +67,16 @@ export async function cleanupUnusedJacketImages() {
     collectUploadReferences(parsed, references);
   }
 
-  const listingResponse = await github(`/contents/${uploadDirectory}?ref=main&per_page=1000`);
-  if (!listingResponse.ok) {
-    throw new Error("uploadsフォルダを取得できませんでした。安全のため画像削除を中止しました。");
+  const entries: GitHubFile[] = [];
+  for (let page = 1; ; page += 1) {
+    const listingResponse = await github(`/contents/${uploadDirectory}?ref=main&per_page=100&page=${page}`);
+    if (!listingResponse.ok) {
+      throw new Error("uploadsフォルダを取得できませんでした。安全のため画像削除を中止しました。");
+    }
+    const pageEntries = await listingResponse.json() as GitHubFile[];
+    entries.push(...pageEntries);
+    if (pageEntries.length < 100) break;
   }
-  const entries = await listingResponse.json() as GitHubFile[];
   const now = Date.now();
   const deleted: string[] = [];
   let keptRecent = 0;
