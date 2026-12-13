@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { isAdminAuthenticated } from "@/lib/admin-auth";
+import { cleanupUnusedJacketImages } from "@/lib/cleanup-unused-jacket-images";
 
 const repo = "mapleorzzz/PCC-Chart-Collection";
 const files = {
@@ -68,7 +69,16 @@ export async function PUT(request: NextRequest) {
       const detail = await updateRes.json().catch(() => ({}));
       throw new Error(detail.message || "GitHubへの保存に失敗しました。");
     }
-    return NextResponse.json({ ok: true });
+    let cleanup: { deleted: string[]; keptRecent: number } | null = null;
+    let cleanupWarning: string | null = null;
+    if (kind === "charts" || kind === "projects" || kind === "scheduled" || kind === "jacketOrder") {
+      try {
+        cleanup = await cleanupUnusedJacketImages();
+      } catch (cleanupError) {
+        cleanupWarning = cleanupError instanceof Error ? cleanupError.message : "未使用画像の自動整理に失敗しました。";
+      }
+    }
+    return NextResponse.json({ ok: true, cleanup, cleanupWarning });
   } catch (error) {
     return NextResponse.json({ error: error instanceof Error ? error.message : "保存に失敗しました。" }, { status: 500 });
   }
