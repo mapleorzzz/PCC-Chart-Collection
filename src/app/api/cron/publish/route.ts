@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { cleanupUnusedJacketImages } from "@/lib/cleanup-unused-jacket-images";
 
 export const dynamic = "force-dynamic";
 
@@ -57,7 +58,16 @@ export async function GET(request: NextRequest) {
       Number.isFinite(Date.parse(item.scheduledAt)) && Date.parse(item.scheduledAt) <= now
     );
 
-    if (due.length === 0) return NextResponse.json({ ok: true, published: 0 });
+    if (due.length === 0) {
+      let cleanup: { deleted: string[]; keptRecent: number } | null = null;
+      let cleanupWarning: string | null = null;
+      try {
+        cleanup = await cleanupUnusedJacketImages();
+      } catch (cleanupError) {
+        cleanupWarning = cleanupError instanceof Error ? cleanupError.message : "未使用画像の自動整理に失敗しました。";
+      }
+      return NextResponse.json({ ok: true, published: 0, cleanup, cleanupWarning });
+    }
 
     const dueIds = new Set(due.map((item) => item.id));
     const nextCharts = [...charts];
@@ -85,7 +95,14 @@ export async function GET(request: NextRequest) {
 
     await update(paths.charts, chartsFile.sha, nextCharts, "cron: publish scheduled charts");
     await update(paths.scheduled, scheduledFile.sha, remaining, "cron: clear published charts");
-    return NextResponse.json({ ok: true, published: due.length });
+    let cleanup: { deleted: string[]; keptRecent: number } | null = null;
+    let cleanupWarning: string | null = null;
+    try {
+      cleanup = await cleanupUnusedJacketImages();
+    } catch (cleanupError) {
+      cleanupWarning = cleanupError instanceof Error ? cleanupError.message : "未使用画像の自動整理に失敗しました。";
+    }
+    return NextResponse.json({ ok: true, published: due.length, cleanup, cleanupWarning });
   } catch (error) {
     return NextResponse.json(
       { error: error instanceof Error ? error.message : "予約公開に失敗しました。" },
