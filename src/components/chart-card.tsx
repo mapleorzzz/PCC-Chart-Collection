@@ -9,6 +9,7 @@ const difficultyStyles: Record<string, string> = {
   AT: "border-[#c18aff]/60 bg-[#c18aff]/10 text-[#d5adff]",
   FM: "border-[#ffb84d]/60 bg-[#ffb84d]/10 text-[#ffd08a]",
   AF: "border-[#f06bd5]/60 bg-[#f06bd5]/10 text-[#ff9de8]",
+  SP: "border-transparent bg-[linear-gradient(90deg,#ef4444_0%,#f59e0b_20%,#84cc16_40%,#06b6d4_60%,#3b82f6_80%,#a855f7_100%)] text-white",
   Other: "border-neutral-600 bg-neutral-700/20 text-neutral-300",
 };
 
