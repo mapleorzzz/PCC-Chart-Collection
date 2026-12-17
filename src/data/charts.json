@@ -153,7 +153,7 @@
     "title": "GENOCIDER",
     "artist": "DJ Myosuke",
     "charter": "囃狼 is genocider",
-    "difficulty": "Other",
+    "difficulty": "FM",
     "level": "16.6",
     "projectIds": [
       "wacca"
@@ -161,7 +161,8 @@
     "publishedAt": "2024-12-03",
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1793758043985-IMG_4837_png.png",
     "youtubeUrl": "https://youtu.be/GF1hbC1rofg?si=ou9-t6STQW8Peg3I",
-    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/1793783199090-GENOCIDER.pez"
+    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/1793783199090-GENOCIDER.pez",
+    "charterSearch": []
   },
   {
     "id": "divewithu",
