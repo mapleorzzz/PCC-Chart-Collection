@@ -326,7 +326,7 @@
     "title": "メズマライザー　破壊",
     "artist": "DJ Raisei",
     "charter": "ねこ×ぬこ×meow×cat×neko3777×とくめい",
-    "difficulty": "Other",
+    "difficulty": "AF",
     "level": "狂",
     "projectIds": [
       "2025afeve"
@@ -335,7 +335,8 @@
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1793786873271-mesmerizer_png.png",
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Mesmerizer_Destroy.pez",
     "youtubeUrl": "https://youtu.be/3cS3egFxg0w",
-    "description": "※アンロックムービーが含まれます。"
+    "description": "※アンロックムービーが含まれます。",
+    "charterSearch": []
   },
   {
     "id": "errcodesp",
