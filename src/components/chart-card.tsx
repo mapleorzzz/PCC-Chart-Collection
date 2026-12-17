@@ -7,6 +7,8 @@ const difficultyStyles: Record<string, string> = {
   HD: "border-[#62a9ff]/60 bg-[#62a9ff]/10 text-[#8fc4ff]",
   IN: "border-[#ff6868]/60 bg-[#ff6868]/10 text-[#ff9292]",
   AT: "border-[#c18aff]/60 bg-[#c18aff]/10 text-[#d5adff]",
+  FM: "border-[#ffb84d]/60 bg-[#ffb84d]/10 text-[#ffd08a]",
+  AF: "border-[#f06bd5]/60 bg-[#f06bd5]/10 text-[#ff9de8]",
   Other: "border-neutral-600 bg-neutral-700/20 text-neutral-300",
 };
 
