@@ -503,7 +503,7 @@ export default function AdminPanel() {
             <div className="min-w-0"><h2 className="text-lg">登録済み譜面</h2><p className="mt-1 text-xs text-neutral-600">{filteredCharts.length} / {data.charts.length} 件表示</p></div>
             <div className="grid min-w-0 grid-cols-1 gap-2">
               <input aria-label="譜面を検索" className={field + " w-full min-w-0"} value={chartSearch} onChange={(e) => setChartSearch(e.target.value)} placeholder="曲名・アーティスト・Charter..." />
-              <select aria-label="難易度で絞り込み" className={field + " w-full min-w-0"} value={chartDifficultyFilter} onChange={(e) => setChartDifficultyFilter(e.target.value)}><option value="all">全難易度</option>{["EZ","HD","IN","AT","FM","AF","Other"].map((d) => <option key={d} value={d}>{d}</option>)}</select>
+              <select aria-label="難易度で絞り込み" className={field + " w-full min-w-0"} value={chartDifficultyFilter} onChange={(e) => setChartDifficultyFilter(e.target.value)}><option value="all">全難易度</option>{["EZ","HD","IN","AT","FM","AF","SP","Other"].map((d) => <option key={d} value={d}>{d}</option>)}</select>
               <select aria-label="並び替え" className={field + " w-full min-w-0"} value={chartSort} onChange={(e) => setChartSort(e.target.value as "newest" | "oldest" | "title")}><option value="newest">新しい順</option><option value="oldest">古い順</option><option value="title">曲名順</option></select>
             </div>
           </div>
@@ -522,7 +522,7 @@ export default function AdminPanel() {
             <label className={label}>アーティスト<input className={field} value={chart.artist} onChange={(e) => setChart({ ...chart, artist: e.target.value })} required /></label>
             <label className={label}>表示用製作者名義（サイトに表示）<input className={field} value={chart.charter} onChange={(e) => setChart({ ...chart, charter: e.target.value })} required /></label>
             <label className={label + " sm:col-span-2"}>検索用製作者名義（非公開・複数可）<textarea className={field + " min-h-32 resize-y leading-6"} rows={5} value={charterSearchText} onChange={(e) => setCharterSearchText(e.target.value)} placeholder={"1行に1名義ずつ入力\n例: maple._.zz\nChaos"} /><span className="mt-1 block text-[10px] text-neutral-600">ここに入力した名義はサイト上に表示されず、製作者検索にだけ使用されます。</span></label>
-            <label className={label}>難易度<select className={field} value={chart.difficulty} onChange={(e) => setChart({ ...chart, difficulty: e.target.value as Chart["difficulty"] })}>{["EZ","HD","IN","AT","FM","AF","Other"].map((d) => <option key={d}>{d}</option>)}</select></label>
+            <label className={label}>難易度<select className={field} value={chart.difficulty} onChange={(e) => setChart({ ...chart, difficulty: e.target.value as Chart["difficulty"] })}>{["EZ","HD","IN","AT","FM","AF","SP","Other"].map((d) => <option key={d}>{d}</option>)}</select></label>
             <label className={label}>レベル<input className={field} value={chart.level} onChange={(e) => setChart({ ...chart, level: e.target.value })} placeholder="例: 15" required /></label>
             <div className="sm:col-span-2"><p className="border-b border-line pb-2 text-[10px] tracking-[0.2em] text-neutral-500">02 / ASSETS & MEDIA</p></div>
             <div className={label}>
@@ -750,7 +750,7 @@ export default function AdminPanel() {
             <label className={label}>アーティスト<input className={field} value={chart.artist} onChange={(e) => setChart({ ...chart, artist: e.target.value })} required /></label>
             <label className={label}>表示用製作者名義（サイトに表示）<input className={field} value={chart.charter} onChange={(e) => setChart({ ...chart, charter: e.target.value })} required /></label>
             <label className={label + " sm:col-span-2"}>検索用製作者名義（非公開・複数可）<textarea className={field + " min-h-32 resize-y leading-6"} rows={5} value={charterSearchText} onChange={(e) => setCharterSearchText(e.target.value)} placeholder={"1行に1名義ずつ入力\n例: maple._.zz\nChaos"} /><span className="mt-1 block text-[10px] text-neutral-600">ここに入力した名義はサイト上に表示されず、製作者検索にだけ使用されます。</span></label>
-            <label className={label}>難易度<select className={field} value={chart.difficulty} onChange={(e) => setChart({ ...chart, difficulty: e.target.value as Chart["difficulty"] })}>{["EZ","HD","IN","AT","FM","AF","Other"].map((d) => <option key={d}>{d}</option>)}</select></label>
+            <label className={label}>難易度<select className={field} value={chart.difficulty} onChange={(e) => setChart({ ...chart, difficulty: e.target.value as Chart["difficulty"] })}>{["EZ","HD","IN","AT","FM","AF","SP","Other"].map((d) => <option key={d}>{d}</option>)}</select></label>
             <label className={label}>レベル<input className={field} value={chart.level} onChange={(e) => setChart({ ...chart, level: e.target.value })} placeholder="例: 15" required /></label>
             <div className="sm:col-span-2"><p className="border-b border-line pb-2 text-[10px] tracking-[0.2em] text-neutral-500">02 / ASSETS & MEDIA</p></div>
             <div className={label}>
