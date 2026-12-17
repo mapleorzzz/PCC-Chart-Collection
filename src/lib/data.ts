@@ -9,7 +9,7 @@ export type Chart = {
   isBoss?: boolean;
   charter: string;
   charterSearch?: string[];
-  difficulty: "EZ" | "HD" | "IN" | "AT" | "FM" | "AF" | "Other";
+  difficulty: "EZ" | "HD" | "IN" | "AT" | "FM" | "AF" | "SP" | "Other";
   level: string;
   jacket?: string;
   fileUrl?: string;
@@ -122,7 +122,7 @@ export function groupCharts(charts: Chart[], dateReferenceCharts: Chart[] = char
   }
   return Array.from(groups.entries()).map(([key, items]) => ({
     chart: items[0],
-    charts: items.sort((a, b) => ["EZ", "HD", "IN", "AT", "FM", "AF", "Other"].indexOf(a.difficulty) - ["EZ", "HD", "IN", "AT", "FM", "AF", "Other"].indexOf(b.difficulty)),
+    charts: items.sort((a, b) => ["EZ", "HD", "IN", "AT", "FM", "AF", "SP", "Other"].indexOf(a.difficulty) - ["EZ", "HD", "IN", "AT", "FM", "AF", "Other"].indexOf(b.difficulty)),
     latestPublishedAt: latestDates.get(key) || items[0].publishedAt
   }));
 }
