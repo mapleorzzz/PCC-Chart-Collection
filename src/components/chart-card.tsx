@@ -2,6 +2,14 @@ import Link from "next/link";
 import { formatLevel, getOrderedJacketImages, type Chart, type JacketOrder } from "@/lib/data";
 import { JacketCarousel } from "@/components/jacket-carousel";
 
+const difficultyStyles: Record<string, string> = {
+  EZ: "border-[#65c98a]/60 bg-[#65c98a]/10 text-[#8de0aa]",
+  HD: "border-[#62a9ff]/60 bg-[#62a9ff]/10 text-[#8fc4ff]",
+  IN: "border-[#ff6868]/60 bg-[#ff6868]/10 text-[#ff9292]",
+  AT: "border-[#c18aff]/60 bg-[#c18aff]/10 text-[#d5adff]",
+  Other: "border-neutral-600 bg-neutral-700/20 text-neutral-300",
+};
+
 export function ChartCard({ chart, group = [chart], jacketOrder = {} }: { chart: Chart; group?: Chart[]; jacketOrder?: JacketOrder }) {
   const jacketImages = getOrderedJacketImages(group, jacketOrder);
   return (
@@ -14,7 +22,13 @@ export function ChartCard({ chart, group = [chart], jacketOrder = {} }: { chart:
           <h3 className="truncate text-sm font-medium text-neutral-100 group-hover:text-white">{chart.title}</h3>
           <p className="mt-1 truncate text-xs text-muted">{chart.artist}</p>
         </div>
-        <span className="flex max-w-[48%] shrink-0 flex-wrap justify-end gap-1">{group.map((item) => <span key={item.id} className="border border-neutral-700 px-2 py-1 text-[10px] tracking-wider text-neutral-300">{item.difficulty} {formatLevel(item.level)}</span>)}</span>
+        <span className="flex max-w-[48%] shrink-0 flex-wrap justify-end gap-1">
+          {group.map((item) => (
+            <span key={item.id} className={`border px-2 py-1 text-[10px] tracking-wider ${difficultyStyles[item.difficulty] ?? difficultyStyles.Other}`}>
+              {item.difficulty} {formatLevel(item.level)}
+            </span>
+          ))}
+        </span>
       </div>
     </Link>
   );
