@@ -276,7 +276,7 @@
     "title": "Fxxking Wedding",
     "artist": "余興",
     "charter": "maple is lying",
-    "difficulty": "Other",
+    "difficulty": "AF",
     "level": "婚",
     "projectIds": [
       "2025afeve"
@@ -285,7 +285,8 @@
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1793785231714-wed_png.png",
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/1793785261995-Fxxking.Wedding.pez",
     "youtubeUrl": "https://youtu.be/L82dFBXDuk8",
-    "songId": "fxxkingwedding"
+    "songId": "fxxkingwedding",
+    "charterSearch": []
   },
   {
     "id": "weddingranpage",
