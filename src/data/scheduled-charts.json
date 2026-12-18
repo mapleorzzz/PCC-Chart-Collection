@@ -103,5 +103,26 @@
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-24T10:58:00.000Z"
+  },
+  {
+    "id": "zegallta",
+    "chart": {
+      "id": "zegallta",
+      "title": "ZegalltA",
+      "artist": "Se-U-Ra",
+      "charter": "CODE:LaiZe",
+      "charterSearch": [],
+      "difficulty": "IN",
+      "isBoss": false,
+      "level": "16.2",
+      "projectIds": [
+        "chunithm"
+      ],
+      "publishedAt": "2026-12-25",
+      "jacket": "https://cdn.discordapp.com/attachments/1583496124860342312/1583496125820698625/zegamod.png?ex=6b269930&is=6b2547b0&hm=4133f983fec249e8ce1be0471004a3abc5e9956f4c9524e22b9f5b56ce670579&",
+      "fileUrl": "https://cdn.discordapp.com/attachments/1583496124860342312/1583496125267320895/ZegalltA.pez?ex=6b269930&is=6b2547b0&hm=41d5ae804c2a41d52df0c3dbb0acdf10364bc308b9e11b851b74f00bbdc7458f&"
+    },
+    "status": "scheduled",
+    "scheduledAt": "2026-12-25T10:58:00.000Z"
   }
 ]
