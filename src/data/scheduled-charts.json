@@ -18,5 +18,24 @@
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-20T11:00:00.000Z"
+  },
+  {
+    "id": "test",
+    "chart": {
+      "id": "test",
+      "title": "test",
+      "artist": "test",
+      "charter": "test",
+      "charterSearch": [],
+      "difficulty": "IN",
+      "isBoss": false,
+      "level": "14",
+      "projectIds": [],
+      "publishedAt": "2026-12-18",
+      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1797599909217-05086_png.png",
+      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/1797599922243-QUATTUORUX.3.pez"
+    },
+    "status": "scheduled",
+    "scheduledAt": "2026-12-18T13:20:00.000Z"
   }
 ]
