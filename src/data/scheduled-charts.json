@@ -18,5 +18,26 @@
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-20T10:58:00.000Z"
+  },
+  {
+    "id": "dre4m1n9",
+    "chart": {
+      "id": "dre4m1n9",
+      "title": "DRE4M1N9",
+      "artist": "Lamanya",
+      "charter": "R41SE＆to99ami",
+      "charterSearch": [],
+      "difficulty": "IN",
+      "isBoss": false,
+      "level": "13.5",
+      "projectIds": [
+        "chunithm"
+      ],
+      "publishedAt": "2026-12-21",
+      "jacket": "https://cdn.discordapp.com/attachments/1583461128741331004/1583490302398963822/dreammod.png?ex=6b2693c3&is=6b254243&hm=a900e71915464ae4772fe9f10f7863268f12a21f2780e5decb88e7b02da6b0d0&",
+      "fileUrl": "https://cdn.discordapp.com/attachments/1583461128741331004/1583461129814937620/DRE4M1N9.pez?ex=6b267898&is=6b252718&hm=1303c648895b9e54449e4c968331f22e8d2bb6c1b292dcd9e5e3aa96799adb37&"
+    },
+    "status": "scheduled",
+    "scheduledAt": "2026-12-21T10:58:00.000Z"
   }
 ]
