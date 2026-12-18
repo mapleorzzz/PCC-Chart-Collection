@@ -6,12 +6,16 @@ export const dynamic = "force-dynamic";
 
 export async function GET() {
   try {
+    // GitHub raw CDN may briefly serve an older JSON response after a commit.
+    // A per-request query string prevents stale CDN cache from hiding newly published charts.
+    const cacheBust = Date.now();
+    const load = (file: string) => fetch(`${base}${file}?v=${cacheBust}`, { cache: "no-store" });
     const [chartsRes, projectsRes, jacketOrderRes, chartOrderRes, bossAppearanceRes] = await Promise.all([
-      fetch(base + "charts.json", { cache: "no-store" }),
-      fetch(base + "projects.json", { cache: "no-store" }),
-      fetch(base + "jacket-order.json", { cache: "no-store" }),
-      fetch(base + "chart-order.json", { cache: "no-store" }),
-      fetch(base + "boss-appearance.json", { cache: "no-store" })
+      load("charts.json"),
+      load("projects.json"),
+      load("jacket-order.json"),
+      load("chart-order.json"),
+      load("boss-appearance.json")
     ]);
     if (!chartsRes.ok || !projectsRes.ok || !jacketOrderRes.ok || !chartOrderRes.ok || !bossAppearanceRes.ok) {
       return NextResponse.json({ error: "データを取得できませんでした。" }, { status: 502 });
