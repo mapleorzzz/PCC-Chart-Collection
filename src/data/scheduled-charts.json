@@ -51,7 +51,9 @@
       "difficulty": "IN",
       "isBoss": false,
       "level": "14.0",
-      "projectIds": [],
+      "projectIds": [
+        "chunithm"
+      ],
       "publishedAt": "2026-12-22",
       "jacket": "https://cdn.discordapp.com/attachments/1583491446986641628/1583491447301087253/echoes.png?ex=6b2694d4&is=6b254354&hm=1064b7f0128320aa4275410d4d8ac72b5671a47fa51b9d70e30d262f500a00bf&",
       "fileUrl": "https://cdn.discordapp.com/attachments/1583491446986641628/1583491626288939169/Echoes.pez?ex=6b2694ff&is=6b25437f&hm=91c107f49e85f82a0ebb2e90184def70f469ff32ace3c8378367bda786035b39&"
