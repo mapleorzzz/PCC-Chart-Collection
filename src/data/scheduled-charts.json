@@ -57,8 +57,8 @@
       ],
       "publishedAt": "2026-12-23",
       "songId": "oracle",
-      "jacket": "https://cdn.discordapp.com/attachments/1583493061441228850/1583493092038680658/oracle.png?ex=6b26965d&is=6b2544dd&hm=31245f2d67f4449e291c882d3ed905427d19beaef28dbecde3076199db6d03d5&",
-      "fileUrl": "https://cdn.discordapp.com/attachments/1583493061441228850/1583493061801943071/Oracle.pez?ex=6b269655&is=6b2544d5&hm=d6a8d586259d706ca5d26854ffd90d53396db0a0fa36ebc1a918cf0f5e5c14c0&"
+      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1797774062873-oracle_png.png",
+      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Oracle.pez"
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-23T10:57:00.000Z"
