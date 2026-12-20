@@ -1051,5 +1051,20 @@
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/1794502350737-QUATTUORUX_IN.pez",
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1794502354024-ab67616d0000b273aaa9c6af3b1e55ea218596ce_jpg.jpg",
     "youtubeUrl": "https://youtu.be/Inp1e4hYkQ4"
+  },
+  {
+    "id": "pastq",
+    "title": "少女PastQ",
+    "artist": "雄之助 feat.ねんね",
+    "charter": "少女Past\"L\"",
+    "charterSearch": [],
+    "difficulty": "IN",
+    "isBoss": false,
+    "level": "13.6",
+    "projectIds": [],
+    "publishedAt": "2026-12-20",
+    "fileUrl": "https://cdn.discordapp.com/attachments/1581655886110400522/1581655886332567624/PastQ.pez?ex=6b1fe755&is=6b1e95d5&hm=c8cbefd2bd7a80cc5cb92fe9a842f9261aa56067f4a6980cf698caa202959d49&",
+    "jacket": "https://cdn.discordapp.com/attachments/1581655886110400522/1581660827939770408/pastq.png?ex=6b1febef&is=6b1e9a6f&hm=f9505449a802413f32e888c02293cb8e753d2dad4d2dfb4a9f36962b221e9d44&",
+    "youtubeUrl": ""
   }
 ]
