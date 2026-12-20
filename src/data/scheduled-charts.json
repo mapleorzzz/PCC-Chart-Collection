@@ -70,7 +70,9 @@
       "title": "folern",
       "artist": "ぬゆり",
       "charter": "Cosmos",
-      "charterSearch": [],
+      "charterSearch": [
+        "Chaos"
+      ],
       "difficulty": "IN",
       "isBoss": false,
       "level": "15.7",
@@ -78,8 +80,8 @@
         "chunithm"
       ],
       "publishedAt": "2026-12-24",
-      "fileUrl": "https://cdn.discordapp.com/attachments/1583494070930505890/1583494071127900160/folern.pez?ex=6b269746&is=6b2545c6&hm=81f0d9a0bb4a9c24658aaaa6cf1d1db433aa47e1531e05e9f27ae2c041472529&",
-      "jacket": "https://cdn.discordapp.com/attachments/1583494070930505890/1583494130997268582/folernmod.png?ex=6b269754&is=6b2545d4&hm=ad2e3338655d05bcc74ae88b3f90d06a12f3f9707117122a89045c45155bfd75&"
+      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/folern.pez",
+      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1797774091544-folernmod_png.png"
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-24T10:57:00.000Z"
