@@ -1084,5 +1084,21 @@
     "publishedAt": "2026-12-21",
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1797773741669-dreammod_png.png",
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/DRE4M1N9.pez"
+  },
+  {
+    "id": "echoes",
+    "title": "Echoes",
+    "artist": "Aiobahn",
+    "charter": "LazyCat",
+    "charterSearch": [],
+    "difficulty": "IN",
+    "isBoss": false,
+    "level": "14.0",
+    "projectIds": [
+      "chunithm"
+    ],
+    "publishedAt": "2026-12-22",
+    "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1797773987483-echoes_png.png",
+    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Echoes.pez"
   }
 ]
