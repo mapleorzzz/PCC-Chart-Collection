@@ -1,27 +1,5 @@
 [
   {
-    "id": "oracle",
-    "chart": {
-      "id": "oracle",
-      "title": "Oracle",
-      "artist": "DJ Noriken",
-      "charter": "Nanokuro & Laz",
-      "charterSearch": [],
-      "difficulty": "IN",
-      "isBoss": false,
-      "level": "15.4",
-      "projectIds": [
-        "chunithm"
-      ],
-      "publishedAt": "2026-12-23",
-      "songId": "oracle",
-      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1797774062873-oracle_png.png",
-      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Oracle.pez"
-    },
-    "status": "scheduled",
-    "scheduledAt": "2026-12-23T10:57:00.000Z"
-  },
-  {
     "id": "folern",
     "chart": {
       "id": "folern",
