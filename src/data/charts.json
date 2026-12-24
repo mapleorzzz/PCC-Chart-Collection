@@ -1117,5 +1117,23 @@
     "songId": "oracle",
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1797774062873-oracle_png.png",
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Oracle.pez"
+  },
+  {
+    "id": "folern",
+    "title": "folern",
+    "artist": "ぬゆり",
+    "charter": "Cosmos",
+    "charterSearch": [
+      "Chaos"
+    ],
+    "difficulty": "IN",
+    "isBoss": false,
+    "level": "15.7",
+    "projectIds": [
+      "chunithm"
+    ],
+    "publishedAt": "2026-12-24",
+    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/folern.pez",
+    "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1797774091544-folernmod_png.png"
   }
 ]
