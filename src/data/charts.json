@@ -1135,5 +1135,21 @@
     "publishedAt": "2026-12-24",
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/folern.pez",
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1797774091544-folernmod_png.png"
+  },
+  {
+    "id": "zegallta",
+    "title": "ZegalltA",
+    "artist": "Se-U-Ra",
+    "charter": "CODE:LaiZe",
+    "charterSearch": [],
+    "difficulty": "IN",
+    "isBoss": false,
+    "level": "16.2",
+    "projectIds": [
+      "chunithm"
+    ],
+    "publishedAt": "2026-12-25",
+    "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1797774147485-zegamod_png.png",
+    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/ZegalltA.pez"
   }
 ]
