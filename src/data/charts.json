@@ -1151,5 +1151,28 @@
     "publishedAt": "2026-12-25",
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1797774147485-zegamod_png.png",
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/ZegalltA.pez"
+  },
+  {
+    "id": "verse-x",
+    "title": "Verse X",
+    "artist": "Yu_Asahina",
+    "charter": "Thank You for the Third PCC Collection",
+    "charterSearch": [
+      "Laz",
+      "怠惰",
+      "Nanokuro",
+      "toppami"
+    ],
+    "difficulty": "IN",
+    "isBoss": false,
+    "level": "16.7",
+    "projectIds": [
+      "chunithm"
+    ],
+    "publishedAt": "2026-12-26",
+    "songId": "verse-x",
+    "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798283962328-3796787266125678_png.png",
+    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Verse.X.pez",
+    "youtubeUrl": "https://youtu.be/nAnYLHXZMr4?si=d4N6MR3joFfIKEs8"
   }
 ]
