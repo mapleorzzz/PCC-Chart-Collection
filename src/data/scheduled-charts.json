@@ -8,7 +8,7 @@
       "charter": "Nanokuro & Laz feat. maple",
       "charterSearch": [],
       "difficulty": "AT",
-      "isBoss": false,
+      "isBoss": true,
       "level": "17.0",
       "projectIds": [
         "chunithm"
