@@ -63,5 +63,25 @@
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-28T10:57:00.000Z"
+  },
+  {
+    "id": "verse-x-at",
+    "chart": {
+      "id": "verse-x-at",
+      "title": "Verse X",
+      "artist": "Yu_Asahina",
+      "charter": "MapleOS X^-9",
+      "charterSearch": [],
+      "difficulty": "AT",
+      "isBoss": false,
+      "level": "17.4",
+      "projectIds": [],
+      "publishedAt": "2026-12-30",
+      "songId": "verse-x",
+      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798360070436-verse_png.png",
+      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Verse.X_AT.pez"
+    },
+    "status": "scheduled",
+    "scheduledAt": "2026-12-30T10:57:00.000Z"
   }
 ]
