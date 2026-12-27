@@ -30,7 +30,7 @@
       "charter": "A Monochrome Celestial Realm",
       "charterSearch": [],
       "difficulty": "AT",
-      "isBoss": false,
+      "isBoss": true,
       "level": "17.2",
       "projectIds": [
         "chunithm"
