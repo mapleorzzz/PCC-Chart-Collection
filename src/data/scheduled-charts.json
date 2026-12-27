@@ -51,7 +51,7 @@
       "charter": "Neko feat.Nanokuro",
       "charterSearch": [],
       "difficulty": "AT",
-      "isBoss": false,
+      "isBoss": true,
       "level": "17.5",
       "projectIds": [
         "chunithm"
