@@ -73,9 +73,11 @@
       "charter": "MapleOS X^-9",
       "charterSearch": [],
       "difficulty": "AT",
-      "isBoss": false,
+      "isBoss": true,
       "level": "17.4",
-      "projectIds": [],
+      "projectIds": [
+        "chunithm"
+      ],
       "publishedAt": "2026-12-30",
       "songId": "verse-x",
       "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798360070436-verse_png.png",
