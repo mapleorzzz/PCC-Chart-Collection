@@ -439,7 +439,8 @@ export default function AdminPanel() {
     return { key, charts, images: [...configured.filter((src) => images.includes(src)), ...images.filter((src) => !configured.includes(src))] };
   }).filter((group) => group.charts.length >= 2 && group.images.length > 0);
   const orderedChartGroups = sortChartGroups(groupCharts(data.charts), data.chartOrder);
-  const bossGroups = Array.from(data.charts.reduce((groups, item) => {
+  // Include scheduled/draft charts so their BOSS appearance can be configured before publication.
+  const bossGroups = Array.from([...data.charts, ...data.scheduledCharts.map((item) => item.chart)].reduce((groups, item) => {
     const key = getSongGroupKey(item); groups.set(key, [...(groups.get(key) || []), item]); return groups;
   }, new Map<string, Chart[]>()).entries()).map(([key, charts]) => ({ key, charts })).filter((group) => group.charts.some((item) => item.isBoss));
   const selectedBossAppearance = selectedBossGroup === "__default__" ? data.bossAppearance.default : data.bossAppearance.songs[selectedBossGroup] || data.bossAppearance.default;
