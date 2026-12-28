@@ -95,6 +95,18 @@
       "cornerTopRight": "#a653ff",
       "cornerBottomLeft": "#b04bff",
       "cornerBottomRight": "#5183ff"
+    },
+    "chart:ultimateforce": {
+      "labelText": "CHUNITHM Collection THIRD BOSS",
+      "labelColor": "#a400a6",
+      "lineColor": "#707070",
+      "frameColor": "#ffffff",
+      "cornerGradientStart": "#a7f3d0",
+      "cornerGradientEnd": "#ffffff",
+      "cornerTopLeft": "#858585",
+      "cornerTopRight": "#A400A6",
+      "cornerBottomLeft": "#a400A6",
+      "cornerBottomRight": "#858585"
     }
   }
 }
