@@ -83,6 +83,18 @@
       "cornerTopRight": "#0a74ff",
       "cornerBottomLeft": "#0062ff",
       "cornerBottomRight": "#62d7fe"
+    },
+    "chart:aethercrest": {
+      "labelText": "CHUNITHM Collection SECOND BOSS",
+      "labelColor": "#ffa2ff",
+      "lineColor": "#7879ff",
+      "frameColor": "#ffffff",
+      "cornerGradientStart": "#a7f3d0",
+      "cornerGradientEnd": "#ffffff",
+      "cornerTopLeft": "#64a7ff",
+      "cornerTopRight": "#a653ff",
+      "cornerBottomLeft": "#b04bff",
+      "cornerBottomRight": "#5183ff"
     }
   }
 }
