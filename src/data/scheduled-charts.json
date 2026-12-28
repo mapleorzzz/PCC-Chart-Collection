@@ -1,26 +1,5 @@
 [
   {
-    "id": "aethercrest",
-    "chart": {
-      "id": "aethercrest",
-      "title": "Aether Crest: Celestial",
-      "artist": "void(Mournfinale) × 水野健治",
-      "charter": "A Monochrome Celestial Realm",
-      "charterSearch": [],
-      "difficulty": "AT",
-      "isBoss": true,
-      "level": "17.2",
-      "projectIds": [
-        "chunithm"
-      ],
-      "publishedAt": "2026-12-28",
-      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798359687325-uf_png.png",
-      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Aether-Crest-Celestial_AT.pez"
-    },
-    "status": "scheduled",
-    "scheduledAt": "2026-12-28T10:57:00.000Z"
-  },
-  {
     "id": "ultimateforce",
     "chart": {
       "id": "ultimateforce",
