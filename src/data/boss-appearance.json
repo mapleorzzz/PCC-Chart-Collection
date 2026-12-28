@@ -107,6 +107,18 @@
       "cornerTopRight": "#A400A6",
       "cornerBottomLeft": "#a400A6",
       "cornerBottomRight": "#858585"
+    },
+    "verse-x": {
+      "labelText": "CHUNITHM Collection FINAL BOSS",
+      "labelColor": "#00fc92",
+      "lineColor": "#fff76b",
+      "frameColor": "#ffffff",
+      "cornerGradientStart": "#a7f3d0",
+      "cornerGradientEnd": "#ffffff",
+      "cornerTopLeft": "#00FC92",
+      "cornerTopRight": "#FFF76B",
+      "cornerBottomLeft": "#FFF76B",
+      "cornerBottomRight": "#00FC92"
     }
   }
 }
