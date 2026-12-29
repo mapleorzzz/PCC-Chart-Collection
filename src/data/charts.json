@@ -1221,5 +1221,22 @@
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798359687325-uf_png.png",
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Aether-Crest-Celestial_AT.pez",
     "youtubeUrl": "https://youtu.be/3_wBdEvofmg?si=Pthcu-zoLXQTMO2Y"
+  },
+  {
+    "id": "ultimateforce",
+    "title": "Ultimate Force",
+    "artist": "Sakuzyo",
+    "charter": "Neko feat.Nanokuro",
+    "charterSearch": [],
+    "difficulty": "AT",
+    "isBoss": true,
+    "level": "17.5",
+    "projectIds": [
+      "chunithm"
+    ],
+    "publishedAt": "2026-12-29",
+    "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798359902818-foceat_png.png",
+    "youtubeUrl": "",
+    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Ultimate.Force_AT.pez"
   }
 ]
