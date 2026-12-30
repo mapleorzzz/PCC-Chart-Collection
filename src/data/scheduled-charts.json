@@ -271,5 +271,27 @@
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-31T11:57:00.000Z"
+  },
+  {
+    "id": "chimimouryou-bakko-at",
+    "chart": {
+      "id": "chimimouryou-bakko-at",
+      "title": "魑魅魍魎 -跋扈-",
+      "artist": "Laur",
+      "charter": "晦日之帝王『怪力乱神』",
+      "charterSearch": [],
+      "difficulty": "IN",
+      "isBoss": false,
+      "level": "17.8",
+      "projectIds": [
+        "2026"
+      ],
+      "publishedAt": "2026-12-31",
+      "songId": "chimimouryoubakko",
+      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798653288634-chimimouryouat_png.png",
+      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/chimimouryou-bakko-_AT.Lv17.pez"
+    },
+    "status": "scheduled",
+    "scheduledAt": "2026-12-31T12:57:00.000Z"
   }
 ]
