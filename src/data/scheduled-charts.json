@@ -260,14 +260,15 @@
       "charter": "除夜之番人『悪鬼羅刹』",
       "charterSearch": [],
       "difficulty": "IN",
-      "isBoss": false,
+      "isBoss": true,
       "level": "16.9",
       "projectIds": [
         "2026"
       ],
       "publishedAt": "2026-12-31",
       "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798653114593-chimimouryou_png.png",
-      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/chimimouryou-bakko-_IN.Lv16.pez"
+      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/chimimouryou-bakko-_IN.Lv16.pez",
+      "songId": "chimimouryoubakko"
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-31T11:57:00.000Z"
