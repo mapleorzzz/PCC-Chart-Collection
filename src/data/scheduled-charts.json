@@ -53,7 +53,9 @@
       "difficulty": "IN",
       "isBoss": false,
       "level": "13.6",
-      "projectIds": [],
+      "projectIds": [
+        "2026"
+      ],
       "publishedAt": "2026-12-31",
       "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798625683636-Unity_png.png",
       "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Unity_IN.Lv13.pez"
