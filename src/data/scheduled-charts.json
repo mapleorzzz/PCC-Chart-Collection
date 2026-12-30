@@ -304,7 +304,7 @@
       "charter": "April's Cat as \"Haze\"",
       "charterSearch": [],
       "difficulty": "FM",
-      "isBoss": false,
+      "isBoss": true,
       "level": "18.7",
       "projectIds": [
         "2026"
