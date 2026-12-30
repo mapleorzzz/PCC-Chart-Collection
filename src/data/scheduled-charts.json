@@ -294,5 +294,26 @@
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-31T12:57:00.000Z"
+  },
+  {
+    "id": "achtstreiks",
+    "chart": {
+      "id": "achtstreiks",
+      "title": "Acht Streiks",
+      "artist": "Human Servant",
+      "charter": "April's Cat as \"Haze\"",
+      "charterSearch": [],
+      "difficulty": "FM",
+      "isBoss": false,
+      "level": "18.7",
+      "projectIds": [
+        "2026"
+      ],
+      "publishedAt": "2026-12-31",
+      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798653500339-Acht_Streiks_png.png",
+      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Acht.Streiks_FM.Lv18.pez"
+    },
+    "status": "scheduled",
+    "scheduledAt": "2026-12-31T13:57:00.000Z"
   }
 ]
