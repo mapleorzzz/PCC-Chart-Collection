@@ -143,6 +143,18 @@
       "cornerTopRight": "#2e58ff",
       "cornerBottomLeft": "#2e7eff",
       "cornerBottomRight": "#38cdff"
+    },
+    "chart:achtstreiks": {
+      "labelText": "2026 New year's Eve SPECIAL CHART",
+      "labelColor": "#7081ff",
+      "lineColor": "#001eff",
+      "frameColor": "#ffffff",
+      "cornerGradientStart": "#a7f3d0",
+      "cornerGradientEnd": "#ffffff",
+      "cornerTopLeft": "#0011ff",
+      "cornerTopRight": "#1e00b3",
+      "cornerBottomLeft": "#0016bd",
+      "cornerBottomRight": "#1100ff"
     }
   }
 }
