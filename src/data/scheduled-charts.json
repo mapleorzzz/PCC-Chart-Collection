@@ -58,5 +58,27 @@
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-31T02:57:00.000Z"
+  },
+  {
+    "id": "skyfall",
+    "chart": {
+      "id": "skyfall",
+      "title": "Skyfall",
+      "artist": "chronon",
+      "charter": "NotTure1",
+      "charterSearch": [],
+      "difficulty": "IN",
+      "isBoss": false,
+      "level": "13.9",
+      "projectIds": [
+        "2026"
+      ],
+      "publishedAt": "2026-12-31",
+      "songId": "skyfall",
+      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798625991857-skyfall_png.png",
+      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Skyfall_IN.Lv13.pez"
+    },
+    "status": "scheduled",
+    "scheduledAt": "2026-12-31T02:57:00.000Z"
   }
 ]
