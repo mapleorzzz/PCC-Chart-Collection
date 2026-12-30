@@ -32,7 +32,9 @@
       "difficulty": "IN",
       "isBoss": false,
       "level": "13.4",
-      "projectIds": [],
+      "projectIds": [
+        "2026"
+      ],
       "publishedAt": "2026-12-31",
       "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798624969745-Daydream_png.png",
       "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Daydream_IN.Lv13.pez"
