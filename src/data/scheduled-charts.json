@@ -84,5 +84,26 @@
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-31T02:57:00.000Z"
+  },
+  {
+    "id": "turningpoint",
+    "chart": {
+      "id": "turningpoint",
+      "title": "Turning POINT",
+      "artist": "Junk",
+      "charter": "maple vs. Chaos @Life",
+      "charterSearch": [],
+      "difficulty": "IN",
+      "isBoss": false,
+      "level": "13.9",
+      "projectIds": [
+        "2026"
+      ],
+      "publishedAt": "2026-12-31",
+      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798626224971-Turning_POINT_png.png",
+      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Turning.POINT_IN.Lv13.pez"
+    },
+    "status": "scheduled",
+    "scheduledAt": "2026-12-31T02:57:00.000Z"
   }
 ]
