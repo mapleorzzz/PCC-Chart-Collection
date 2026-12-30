@@ -20,5 +20,24 @@
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-30T10:57:00.000Z"
+  },
+  {
+    "id": "daydream",
+    "chart": {
+      "id": "daydream",
+      "title": "DayDream",
+      "artist": "RiraN",
+      "charter": "Fevm1r",
+      "charterSearch": [],
+      "difficulty": "IN",
+      "isBoss": false,
+      "level": "13.4",
+      "projectIds": [],
+      "publishedAt": "2026-12-31",
+      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798624969745-Daydream_png.png",
+      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Daydream_IN.Lv13.pez"
+    },
+    "status": "scheduled",
+    "scheduledAt": "2026-12-30T02:57:00.000Z"
   }
 ]
