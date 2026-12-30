@@ -48,5 +48,15 @@
     "organizer": "PCC Administrator",
     "startDate": "2026-12-20",
     "endDate": "2026-12-26"
+  },
+  {
+    "id": "2026",
+    "name": "2026 New year's Eve",
+    "description": "-",
+    "year": 2026,
+    "organizer": "Chaos",
+    "startDate": "2026-12-31",
+    "endDate": "2026-12-31",
+    "cover": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798625794009-159_20261127124219_png.png"
   }
 ]
