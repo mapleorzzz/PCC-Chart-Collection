@@ -281,8 +281,8 @@
       "artist": "Laur",
       "charter": "晦日之帝王『怪力乱神』",
       "charterSearch": [],
-      "difficulty": "IN",
-      "isBoss": false,
+      "difficulty": "AT",
+      "isBoss": true,
       "level": "17.8",
       "projectIds": [
         "2026"
