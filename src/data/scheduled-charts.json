@@ -250,5 +250,26 @@
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-31T08:57:00.000Z"
+  },
+  {
+    "id": "chimimouryou-bakko-",
+    "chart": {
+      "id": "chimimouryou-bakko-",
+      "title": "魑魅魍魎 -跋扈-",
+      "artist": "Laur",
+      "charter": "除夜之番人『悪鬼羅刹』",
+      "charterSearch": [],
+      "difficulty": "IN",
+      "isBoss": false,
+      "level": "16.9",
+      "projectIds": [
+        "2026"
+      ],
+      "publishedAt": "2026-12-31",
+      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798653114593-chimimouryou_png.png",
+      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/chimimouryou-bakko-_IN.Lv16.pez"
+    },
+    "status": "scheduled",
+    "scheduledAt": "2026-12-31T11:57:00.000Z"
   }
 ]
