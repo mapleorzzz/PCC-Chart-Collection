@@ -131,6 +131,18 @@
       "cornerTopRight": "#f1ff2e",
       "cornerBottomLeft": "#f1ff2e",
       "cornerBottomRight": "#ff4242"
+    },
+    "skyfall": {
+      "labelText": "2026 New year's Eve SPECIAL CHART",
+      "labelColor": "#00bfff",
+      "lineColor": "#4897fe",
+      "frameColor": "#ffffff",
+      "cornerGradientStart": "#a7f3d0",
+      "cornerGradientEnd": "#ffffff",
+      "cornerTopLeft": "#48d1fe",
+      "cornerTopRight": "#2e58ff",
+      "cornerBottomLeft": "#2e7eff",
+      "cornerBottomRight": "#38cdff"
     }
   }
 }
