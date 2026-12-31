@@ -1,24 +1,5 @@
 [
   {
-    "id": "wolvraves",
-    "chart": {
-      "id": "wolvraves",
-      "title": "WOLVRAVES",
-      "artist": "ARIES",
-      "charter": "WINGNIGHTS",
-      "charterSearch": [],
-      "difficulty": "IN",
-      "isBoss": false,
-      "level": "16.2",
-      "projectIds": [],
-      "publishedAt": "2026-12-31",
-      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/WOLVRAVES_IN.Lv16.pez",
-      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798650944782-wolvraves_png.png"
-    },
-    "status": "scheduled",
-    "scheduledAt": "2026-12-31T08:57:00.000Z"
-  },
-  {
     "id": "pupagrg",
     "chart": {
       "id": "pupagrg",
