@@ -1320,5 +1320,69 @@
     "publishedAt": "2026-12-31",
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798626224971-Turning_POINT_png.png",
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Turning.POINT_IN.Lv13.pez"
+  },
+  {
+    "id": "8blue",
+    "title": "8BLUE",
+    "artist": "ariiol & PIKASONIC",
+    "charter": "Nanokuro",
+    "charterSearch": [],
+    "difficulty": "IN",
+    "isBoss": false,
+    "level": "14.0",
+    "projectIds": [
+      "2026"
+    ],
+    "publishedAt": "2026-12-31",
+    "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798634194249-8blue_png.png",
+    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/8BLUE_IN.Lv14.pez"
+  },
+  {
+    "id": "buster",
+    "title": "超限界バスター",
+    "artist": "¿?shimon",
+    "charter": "NotTure1",
+    "charterSearch": [],
+    "difficulty": "IN",
+    "isBoss": false,
+    "level": "14.9",
+    "projectIds": [
+      "2026"
+    ],
+    "publishedAt": "2026-12-31",
+    "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798634817969-buster_png.png",
+    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/buster_IN.Lv14.pez"
+  },
+  {
+    "id": "redreamingangel",
+    "title": "ReDreaming Angel",
+    "artist": "Sān-Z · HOYO-MiX · BPM15Q · 苺りなはむ · 4s4ki",
+    "charter": "Delusion's Prelude",
+    "charterSearch": [],
+    "difficulty": "IN",
+    "isBoss": false,
+    "level": "15.0",
+    "projectIds": [
+      "2026"
+    ],
+    "publishedAt": "2026-12-31",
+    "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798634998111-redreaming_png.png",
+    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/ReDreaming.Angel_IN.Lv15.pez"
+  },
+  {
+    "id": "loopingtherooms",
+    "title": "ループザルーム feat.初音ミク",
+    "artist": "ルシノ",
+    "charter": "NotTure1",
+    "charterSearch": [],
+    "difficulty": "IN",
+    "isBoss": false,
+    "level": "15.4",
+    "projectIds": [
+      "2026"
+    ],
+    "publishedAt": "2026-12-31",
+    "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798635140604-looproom_png.png",
+    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/looping-the-rooms-feat.hatsune-miku_AT.Lv15.pez"
   }
 ]
