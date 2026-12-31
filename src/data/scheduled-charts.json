@@ -1,26 +1,5 @@
 [
   {
-    "id": "giselle",
-    "chart": {
-      "id": "giselle",
-      "title": "Giselle",
-      "artist": "Sobrem a.k.a. Widowmaker",
-      "charter": "Fevm1r feat.Nanokuro",
-      "charterSearch": [],
-      "difficulty": "IN",
-      "isBoss": false,
-      "level": "15.6",
-      "projectIds": [
-        "2026"
-      ],
-      "publishedAt": "2026-12-31",
-      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Giselle_IN.Lv15.pez",
-      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798645995957-giselle_png.png"
-    },
-    "status": "scheduled",
-    "scheduledAt": "2026-12-31T08:57:00.000Z"
-  },
-  {
     "id": "wolvraves",
     "chart": {
       "id": "wolvraves",
