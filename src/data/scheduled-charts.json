@@ -65,28 +65,6 @@
     "scheduledAt": "2026-12-31T12:57:00.000Z"
   },
   {
-    "id": "skyfallfm",
-    "chart": {
-      "id": "skyfallfm",
-      "title": "Skyfall",
-      "artist": "chronon",
-      "charter": "\"Outside of the shape\" is Judgeline\"",
-      "charterSearch": [],
-      "difficulty": "FM",
-      "isBoss": true,
-      "level": "■",
-      "projectIds": [
-        "2026"
-      ],
-      "publishedAt": "2026-12-31",
-      "songId": "skyfall",
-      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Skyfall_FM.LvSquare.pez",
-      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798653629146-skyfalllsp_png.png"
-    },
-    "status": "scheduled",
-    "scheduledAt": "2026-12-31T13:57:00.000Z"
-  },
-  {
     "id": "giselle",
     "chart": {
       "id": "giselle",
