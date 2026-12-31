@@ -1265,9 +1265,7 @@
     "difficulty": "IN",
     "isBoss": false,
     "level": "13.6",
-    "projectIds": [
-      "2026"
-    ],
+    "projectIds": [],
     "publishedAt": "2026-12-31",
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798625683636-Unity_png.png",
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Unity_IN.Lv13.pez"
@@ -1281,9 +1279,7 @@
     "difficulty": "IN",
     "isBoss": false,
     "level": "13.9",
-    "projectIds": [
-      "2026"
-    ],
+    "projectIds": [],
     "publishedAt": "2026-12-31",
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798626224971-Turning_POINT_png.png",
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Turning.POINT_IN.Lv13.pez"
@@ -1297,9 +1293,7 @@
     "difficulty": "IN",
     "isBoss": false,
     "level": "15.0",
-    "projectIds": [
-      "2026"
-    ],
+    "projectIds": [],
     "publishedAt": "2026-12-31",
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798634998111-redreaming_png.png",
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/ReDreaming.Angel_IN.Lv15.pez"
@@ -1313,9 +1307,7 @@
     "difficulty": "AT",
     "isBoss": false,
     "level": "16.9",
-    "projectIds": [
-      "2026"
-    ],
+    "projectIds": [],
     "publishedAt": "2026-12-31",
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798652405469-pupa_png.png",
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/PUPA.GRG.REMIX._AT.Lv16.pez"
@@ -1343,9 +1335,7 @@
     "difficulty": "AT",
     "isBoss": true,
     "level": "17.8",
-    "projectIds": [
-      "2026"
-    ],
+    "projectIds": [],
     "publishedAt": "2026-12-31",
     "songId": "chimimouryoubakko",
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798653288634-chimimouryouat_png.png",
