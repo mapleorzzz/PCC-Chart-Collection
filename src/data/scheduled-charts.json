@@ -40,28 +40,6 @@
     "scheduledAt": "2026-12-31T08:57:00.000Z"
   },
   {
-    "id": "volpalize",
-    "chart": {
-      "id": "volpalize",
-      "title": "VorpΛlize",
-      "artist": "Reku Mochizuki",
-      "charter": "N vs. 汞",
-      "charterSearch": [],
-      "difficulty": "AT",
-      "isBoss": false,
-      "level": "16.9",
-      "projectIds": [
-        "2026"
-      ],
-      "publishedAt": "2026-12-31",
-      "youtubeUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/VorpAlize_AT.Lv16.pez",
-      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798652506633-vorpalize_png.png",
-      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/VorpAlize_AT.Lv16.pez"
-    },
-    "status": "scheduled",
-    "scheduledAt": "2026-12-31T08:57:00.000Z"
-  },
-  {
     "id": "chimimouryou-bakko-",
     "chart": {
       "id": "chimimouryou-bakko-",
