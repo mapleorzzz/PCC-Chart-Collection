@@ -1303,5 +1303,35 @@
     "publishedAt": "2026-12-31",
     "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798634998111-redreaming_png.png",
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/ReDreaming.Angel_IN.Lv15.pez"
+  },
+  {
+    "id": "pupagrg",
+    "title": "PUPA (GRG REMIX)",
+    "artist": "モリモリあつし Remixed by ガリガリさむし",
+    "charter": "Butterflies' slash -Retrieval-",
+    "charterSearch": [],
+    "difficulty": "AT",
+    "isBoss": false,
+    "level": "16.9",
+    "projectIds": [
+      "2026"
+    ],
+    "publishedAt": "2026-12-31",
+    "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798652405469-pupa_png.png",
+    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/PUPA.GRG.REMIX._AT.Lv16.pez"
+  },
+  {
+    "id": "giselle",
+    "title": "Giselle",
+    "artist": "Sobrem a.k.a. Widowmaker",
+    "charter": "Fevm1r feat.Nanokuro",
+    "charterSearch": [],
+    "difficulty": "IN",
+    "isBoss": false,
+    "level": "15.6",
+    "projectIds": [],
+    "publishedAt": "2026-12-31",
+    "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798704023022-giselle_png.png",
+    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Giselle_IN.Lv15.pez"
   }
 ]
