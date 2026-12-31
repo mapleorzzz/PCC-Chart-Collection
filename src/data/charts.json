@@ -1289,22 +1289,6 @@
     "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Turning.POINT_IN.Lv13.pez"
   },
   {
-    "id": "8blue",
-    "title": "8BLUE",
-    "artist": "ariiol & PIKASONIC",
-    "charter": "Nanokuro",
-    "charterSearch": [],
-    "difficulty": "IN",
-    "isBoss": false,
-    "level": "14.0",
-    "projectIds": [
-      "2026"
-    ],
-    "publishedAt": "2026-12-31",
-    "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798634194249-8blue_png.png",
-    "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/8BLUE_IN.Lv14.pez"
-  },
-  {
     "id": "buster",
     "title": "超限界バスター",
     "artist": "¿?shimon",
