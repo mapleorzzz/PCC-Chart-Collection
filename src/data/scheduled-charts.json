@@ -1,25 +1,24 @@
 [
   {
-    "id": "chimimouryou-bakko-",
+    "id": "pupagrg",
     "chart": {
-      "id": "chimimouryou-bakko-",
-      "title": "魑魅魍魎 -跋扈-",
-      "artist": "Laur",
-      "charter": "除夜之番人『悪鬼羅刹』",
+      "id": "pupagrg",
+      "title": "PUPA (GRG REMIX)",
+      "artist": "モリモリあつし Remixed by ガリガリさむし",
+      "charter": "Butterflies' slash -Retrieval-",
       "charterSearch": [],
-      "difficulty": "IN",
-      "isBoss": true,
+      "difficulty": "AT",
+      "isBoss": false,
       "level": "16.9",
       "projectIds": [
         "2026"
       ],
       "publishedAt": "2026-12-31",
-      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798653114593-chimimouryou_png.png",
-      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/chimimouryou-bakko-_IN.Lv16.pez",
-      "songId": "chimimouryoubakko"
+      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798652405469-pupa_png.png",
+      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/PUPA.GRG.REMIX._AT.Lv16.pez"
     },
     "status": "scheduled",
-    "scheduledAt": "2026-12-31T11:57:00.000Z"
+    "scheduledAt": "2026-12-31T08:57:00.000Z"
   },
   {
     "id": "chimimouryou-bakko-at",
@@ -42,5 +41,24 @@
     },
     "status": "scheduled",
     "scheduledAt": "2026-12-31T12:57:00.000Z"
+  },
+  {
+    "id": "giselle",
+    "chart": {
+      "id": "giselle",
+      "title": "Giselle",
+      "artist": "Sobrem a.k.a. Widowmaker",
+      "charter": "Fevm1r feat.Nanokuro",
+      "charterSearch": [],
+      "difficulty": "IN",
+      "isBoss": false,
+      "level": "15.6",
+      "projectIds": [],
+      "publishedAt": "2026-12-31",
+      "jacket": "https://raw.githubusercontent.com/mapleorzzz/PCC-Chart-Collection/main/public/uploads/1798704023022-giselle_png.png",
+      "fileUrl": "https://github.com/mapleorzzz/PCC-Chart-Collection/releases/download/chart-files/Giselle_IN.Lv15.pez"
+    },
+    "status": "scheduled",
+    "scheduledAt": "2026-12-31T08:57:00.000Z"
   }
 ]
